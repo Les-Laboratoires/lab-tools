@@ -9,7 +9,7 @@
 
 ## Description
 
-Bot de gestion des Laboratoires, écrit en TypeScript avec le framework bot.ts.  
+Bot de gestion de Neodevs, écrit en TypeScript avec le framework bot.ts.  
 This bot is private and cannot be invited in other servers.
 
 ## Specifications

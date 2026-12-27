@@ -22,7 +22,7 @@ export async function generateThreadTitle(
 		messages: [
 			{
 				role: "system",
-				content: `We are in a JavaScript developer helping Discord server.
+				content: `We are in Neodevs, a French-speaking Discord server for developers who work with AI.
 					Your role is to generate an accurate title for the current topic of the thread.
 					The generated title should represent the problem of the author of the thread.
 					There should be no mention of "need help" in the title, this would not be relevant in a support server.
@@ -69,7 +69,7 @@ export async function generateThreadHint(
 			{
 				role: "system",
 				content:
-					"We are in a JavaScript developer helping Discord server. " +
+					"We are in Neodevs, a French-speaking Discord server for developers who work with AI. " +
 					"You are a helping bot on this Discord server. " +
 					"Your role is to generate quick help on the current problem in the conversation. " +
 					"Your answer must not exceed 2000 characters. " +
@@ -131,7 +131,7 @@ export async function generateDocURLList(tags: string): Promise<string> {
 			{
 				role: "system",
 				content: `
-          We are in a JavaScript developer helping Discord server.
+          We are in Neodevs, a French-speaking Discord server for developers who work with AI.
           You are a helping bot on this Discord server.
           Your role is to generate a list of links to documentation pages about the tags provided.
           The list must be in markdown and as long as you want.

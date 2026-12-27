@@ -2,7 +2,7 @@
 	"name": "lab-tools",
 	"version": "v9.0.0-Nirbose",
 	"author": "ghom",
-	"description": "Bot de gestion des Laboratoires, écrit en TypeScript avec le framework bot.ts.",
+	"description": "Bot de gestion de Neodevs, écrit en TypeScript avec le framework bot.ts.",
 	"main": "src/index.ts",
 	"type": "module",
 	"scripts": {
