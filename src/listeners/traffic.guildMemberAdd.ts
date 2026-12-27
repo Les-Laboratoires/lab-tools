@@ -93,7 +93,7 @@ export default new Listener({
 			if (!(await getUser(member))) {
 				try {
 					const message = await member.send(
-						"Welcome to the **Les Laboratoires** network.\nOne of these servers may be of interest to you!",
+						"Bienvenue sur le réseau **Neodevs**.\nCes serveurs peuvent aussi t'intéresser.",
 					)
 
 					if (message.channel.isSendable())
